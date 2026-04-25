@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Generated artifacts
+out/
+public/audio/
+
+# Environment (secrets)
+.env
+
+# Per-project source folders are kept (each project's TSX + scripts.ts).
+# Audio output for each project is regenerated.
+
+# IDE / OS
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
